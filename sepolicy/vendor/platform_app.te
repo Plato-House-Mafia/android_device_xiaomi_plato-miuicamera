@@ -6,5 +6,5 @@ allow platform_app_36 vendor_camera_data_file:file rw_file_perms;
 
 allow platform_app_36 app_data_file:file execute;
 
-get_prop(platform_app_36, vendor_audio_prop)
+#get_prop(platform_app_36, vendor_audio_prop)
 get_prop(platform_app_36, vendor_mtk_camera_prop)
