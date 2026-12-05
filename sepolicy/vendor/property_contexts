@@ -1,0 +1,2 @@
+# Vidhance EIS configuration read by the MediaTek camera HAL.
+vendor.vidhance.    u:object_r:vendor_mtk_camera_prop:s0 prefix

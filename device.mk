@@ -8,10 +8,6 @@
 PRODUCT_COPY_FILES += \
     ${LOCAL_PATH}/configs/device_features/plato.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/device_features/plato.xml
 
-# MiuiCamera Icon Overlay
-PRODUCT_PACKAGES += \
-    MiuiCameraOverlayIcon
-
 # MiuiCamera Permissions
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/permissions/com.xiaomi.hardware.camera.companion.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.xiaomi.hardware.camera.companion.xml \

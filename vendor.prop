@@ -1,0 +1,8 @@
+# RHPorts Vidhance EIS CLOCK_BOOTTIME timestamp sync & FOV tuning (plato: 1080p30/60 + 4K30/60)
+vendor.vidhance.debug.timestamp.metamode=0
+vendor.vidhance.gyro.timestampbaseconversion=0
+vendor.vidhance.ois.timestampbaseconversion=0
+vendor.vidhance.preview.vs.cropfactor=0.90
+vendor.vidhance.video.vs.cropfactor=0.90
+vendor.vidhance.preview.ldc.factor=0
+vendor.vidhance.video.ldc.factor=0
