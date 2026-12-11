@@ -11,6 +11,8 @@ $(call inherit-product-if-exists, device/xiaomi/plato-miuicamera/device.mk)
 
 The Leica 6.0 APK and ten matching vendor camera libraries come from the RHPorts plato module. Keep the pinned blobs in the camera and plato vendor repositories together when updating. The APK uses the ROM platform certificate at build time. Its resource table places the overlayable metadata after the resource types for AAPT2 compatibility.
 
+The vendor APK includes the [AOSP compatibility patch](blob-patches/leica-6.0-aosp.patch) for video camera selection, recorder audio extensions and the Beauty panel. To reproduce the dex changes on version 6.0.001240.1, disassemble the first three dex files with baksmali into `classes/`, `classes2/` and `classes3/` using API 35 and code-offset labels. Apply the patch from their parent directory and assemble each directory with smali using the same API level.
+
 ## Credits
 - RHPorts (raph) for the Leica 6.0 plato APK, camera HAL fixes and Vidhance settings.
 - [NaufalSaputraa/PlatoCamera](https://github.com/NaufalSaputraa/PlatoCamera) - PlatoCamera Project | ANGLE/Mediatek Libs fixes, Adapt to Xiaomi 12T compatibility
