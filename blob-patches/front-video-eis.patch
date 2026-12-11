@@ -1,0 +1,25 @@
+--- a/classes2/com/android/camera/module/VideoModule.smali
++++ b/classes2/com/android/camera/module/VideoModule.smali
+@@ -11367,6 +11367,22 @@
+ .method public isEisOn(Z)Z
+     .registers 11
+ 
++    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lt6/j;
++
++    invoke-interface {v0}, Lt6/j;->E0()I
++
++    move-result v0
++
++    const/4 v1, 0x1
++
++    if-ne v0, v1, :plato_rear_eis
++
++    const/4 v0, 0x0
++
++    return v0
++
++    :plato_rear_eis
++
+     .line 4
+     iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lt6/j;
+ 
